@@ -9,6 +9,6 @@
 * Type **y** to execute the updates if any.
 * Run _**Anaconda Navigator**_.
 * From the left pane, click _Environments_.
-* Click _Create_ from the bottom of the screen.
+* Click _Create_ from the bottom of the screen and create a new environment.
 * From the left pane, click _Home_.
 * Install _**Jupitar**_ and _**Spyder**_.
