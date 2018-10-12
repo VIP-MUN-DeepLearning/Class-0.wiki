@@ -3,7 +3,12 @@
 * Download **_Python 3.7 Version_**
 * Run the setup file and follow the instructions.
 * Click on **Windows** button and type _Anaconda Prompt_.
-* Run _**conda update conda**_.
-* Type _**y**_ to execute the updates if any.
-* Run _**conda update --all**_.
-* Type _**y**_ to execute the updates if any.
+* Run **conda update conda**.
+* Type **y** to execute the updates if any.
+* Run **conda update --all**.
+* Type **y** to execute the updates if any.
+* Run _**Anaconda Navigator**_.
+* From the left pane, click _Environments_.
+* Click _Create_ from the bottom of the screen.
+* From the left pane, click _Home_.
+* Install _**Jupitar**_ and _**Spyder**_.
