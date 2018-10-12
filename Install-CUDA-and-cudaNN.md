@@ -1,1 +1,1 @@
-## Step2: Install CUDA and cudaNN
+## Step 2: Install CUDA and cudaNN
